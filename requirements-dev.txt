@@ -1,0 +1,4 @@
+# 运行测试与本地示例所需的额外依赖（运行镜像只需 requirements.txt）
+-r requirements.txt
+pytest>=8.0
+httpx>=0.27
